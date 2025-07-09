@@ -1,1 +1,0 @@
-This is the wiki for the SFU CSSS frontend.
