@@ -1,3 +1,19 @@
+Use the links to jump to your appropriate skill level:
+* [New to Web Development](#starting-out)
+* [New to Angular, but have used other frameworks before](#new-to-angular)
+
+# Starting out
+Welcome to this CSSS Project and thank you for showing interest! If you're here to learn about how web development works or just want to pad your resume with projects then this is a great place to start. The W3 Committee will do their best to help you start your journey.
+
+## New to Angular
+I recommend doing the [Angular tutorial](https://angular.dev/tutorials) if you're completely new to Angular.
+
+If you think you have a solid understanding, try making a [TODO app](https://frontendmasters.com/blog/building-a-todo-app-from-scratch-step-1-planning-design/) in Angular.
+
+If you're coming from a different framework and have a solid understanding of how they work, [this video is pretty good](https://www.youtube.com/watch?v=oUmVFHlwZsI). If you want just a basic understanding of components and services watch it starting from [here](https://youtu.be/oUmVFHlwZsI?si=tiHNH9RdL6dzC_zu&t=918) up to about **1:07:45**.
+
+Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/lets-build-a-pokedex-with-react-part-1-e1ba0b9387a7), but in Angular. Use the video as a guide or ask the W3 Committee.
+
 # Main Site
 When working on the main site, utilize the Angular CLI as much as possible. This is to ensure your code is scaffolded properly.
 
