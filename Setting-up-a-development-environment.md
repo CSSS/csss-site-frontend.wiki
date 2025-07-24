@@ -22,17 +22,17 @@ npm install -g @angular/cli
 <img width="1234" height="48" alt="image" src="https://github.com/user-attachments/assets/2eda6d1e-4462-4d2c-89d4-77b8f08324ef" />
 
 1. Clone the repo (use SSH):
-```
+```shell
 git clone git@github.com:CSSS/csss-site-frontend.git # if you forked the repo use your forked URL
 ```
 
 2. Install the dependencies:
-```
+```shell
 npm ci
 ```
 
 3. Start the frontend server:
-```
+```shell
 npm run start // will run some pre-build scripts
 or
 ng serve // only works after building
@@ -43,7 +43,7 @@ ng serve // only works after building
 # Optionals
 
 * You can serve the website over your local network, so you can test it on a different device. Run the following command:
-```
+```shell
 ng serve --host=0.0.0.0
 ```
 and then you can access the site on a device on the same network at `http://<IP of hosting device>:8080`
