@@ -41,6 +41,8 @@ You can run them both using:
 npm run pre-commit # Runs ESLint and then Prettier
 ```
 
+If ESLint gives you errors, try and address them. Don't use `eslint-disable` unless there's no other way around something. If you're not sure about something just ask!
+
 Now you're ready to commit your code!
 
 # Submitting your changes
