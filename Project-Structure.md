@@ -15,7 +15,7 @@ Here are some skills you can put on your resume.
 ## Main Site
 At the moment, the main site is fully single-page application (SPA) and client-side rendered (CSR). We are using Angular 20, which stabilized a paradigm shift that has been built up since Angular 16.
 
-## Static sites
+## Static Sites
 The current static sites are for the events that the CSSS runs. They are `tech-fair`, `frosh`, `madness` and `fall-hacks`. These are all being transitioned to be independent from the main site and are made using the trio of HTML/CSS/JavaScript.
 
 # Directory Structure
