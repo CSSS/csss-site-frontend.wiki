@@ -29,14 +29,11 @@ Whether you've forked the repo or are working directly on here, it helps to keep
 * `feat_issue-number_feature-name`
 
      e.g. `feat_22_exam-bank`, similar to above, we know it's a project or feature, which issue it's linked to and what the project roughly is
-<details>
-    <summary>Git command</summary>
 
 ```shell
 # Make sure you're on `main` first
 git checkout -b <name-of-local-branch>
 ```
-</details>
 
 Please try and stick to these naming conventions. Also, try and base everything off of `main`. If you're working on stuff for the Angular rewrite, base your branch off `ng-rewrite`.
 
