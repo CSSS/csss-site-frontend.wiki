@@ -1,4 +1,4 @@
-###  TL;DR:
+#  TL;DR:
 1. Name your branch appropriately
     1.  `fix_issue-number_short-description-of-issue` for bug fixes. Omit `issue-number` if there is no issue/ticket on GitHub for the bug
     2. `feat_issue-number_feature-name` for features. There should be an issue number for features.
