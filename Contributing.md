@@ -1,3 +1,4 @@
+**Treat `ng-rewrite` as `main` for now**
 #  TL;DR
 1. Name your branch appropriately
     1.  `fix_issue-number_short-description-of-issue` for bug fixes. Omit `issue-number` if there is no issue/ticket on GitHub for the bug
@@ -28,6 +29,14 @@ Whether you've forked the repo or are working directly on here, it helps to keep
 * `feat_issue-number_feature-name`
 
      e.g. `feat_22_exam-bank`, similar to above, we know it's a project or feature, which issue it's linked to and what the project roughly is
+<details>
+    <summary>Git command</summary>
+
+```shell
+# Make sure you're on `main` first
+git checkout -b <name-of-local-branch>
+```
+</details>
 
 Please try and stick to these naming conventions. Also, try and base everything off of `main`. If you're working on stuff for the Angular rewrite, base your branch off `ng-rewrite`.
 
@@ -53,16 +62,33 @@ If ESLint gives you errors, try and address them. Don't use `eslint-disable` unl
 
 Now you're ready to commit your code!
 
-## Submitting your changes
+## Submitting your changes for review
 ### Test your changes locally with `main`
-Before pushing your code up, make sure you've [rebased](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) your branch off `main` and ensured everything still works. If everything works, you may push your code up, open a pull request and now your job is done (for now). Someone will review your code and either ask you to make changes or approve it. The process looks something like this:
+Before pushing your code up, make sure you've [rebased](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) your branch off `main` and test everything again. It's your responsibility to resolve any merge conflicts that may arise. If you're working on the main site that means the app compiles, there are no error pre-commit errors and your feature works exactly how it should. If you're doing work on the static sites, there is no compilation errors, so just make sure your site still works.
 ```shell
 git fetch # Update your local repository with any changes on remote
 git rebase origin main # Update your local
 ```
+You can push your code up at this point.
+
+```shell
+git push origin <name-of-remote-branch>
+```
 
 ### Opening a pull request
-Once approved, if you're submitting your code to `main`, it will be **squashed**, so write a well-written description of your changes. When the changes are squashed, your tiny commits will be lost and we'll have a clean, singular history on `main`. If your code is tied to an issue, add a [keyword](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) to automatically close the issue once your PR is merged in, examples below.
+Open a pull request (PR) on GitHub with the base as `main` and compare as your branch. Hit "Create a pull Request" and you're
+<details>
+    <summary>Open a PR on GitHub</summary>
+<img width="959" height="302" alt="image" src="https://github.com/user-attachments/assets/a8ba2ff0-f80b-4580-b379-b2c9cc59ba2c" />
+</details>
+
+Someone will review your code and either ask you to make changes or approve it. Once approved, your code will be **squashed**, so write a well-written description of your changes. When the changes are squashed, your smaller commits will be combined together into one big commit, so make sure to provide anything that could be important in the PR message, as that is what the log on git will show. If your code is tied to an issue, add a [closing keyword](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) to automatically close the issue once your PR is merged in. If your changes close multiple issues make sure to mention all of them.
+<details>
+    <summary>Closing keywords</summary>
+<img width="105" height="276" alt="image" src="https://github.com/user-attachments/assets/5c19f9ea-53d6-458e-bcc8-dabeb691c77c" />
+
+<img width="720" height="318" alt="image" src="https://github.com/user-attachments/assets/2a69fc48-e99d-4fbc-8815-95d7cf474aa7" />
+</details>
 
 For a feature:
 ```markdown
@@ -77,6 +103,8 @@ Features:
 * list
 * of
 * features
+* e.g. Added a new tab in the activity: Exam bank
+* e.g. Users can view old exams, by year, class and semester
 ```
 For a bug fix:
 ```markdown
