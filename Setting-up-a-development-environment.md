@@ -18,9 +18,12 @@ npm install -g @angular/cli
 ```
 
 # Development
+0. If you're not on the W3 committee you won't be able to submit changes to the main repo. You will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it first.
+<img width="1234" height="48" alt="image" src="https://github.com/user-attachments/assets/2eda6d1e-4462-4d2c-89d4-77b8f08324ef" />
+
 1. Clone the repo (use SSH):
 ```
-git clone git@github.com:CSSS/csss-site-frontend.git
+git clone git@github.com:CSSS/csss-site-frontend.git # if you forked the repo use your forked URL
 ```
 
 2. Install the dependencies:
