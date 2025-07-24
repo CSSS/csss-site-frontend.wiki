@@ -10,7 +10,9 @@ You will need:
     * You may want to use [Node Version Manager](https://github.com/nvm-sh/nvm) `nvm` to manage your Node version, in case you're working on other projects
 * `npm`: 10.9.X
 * The Angular CLI: 20.X.X
-    * This is used to generate all the building blocks of Angular
+    * This is used to generate all the components, services, directives, etc. in Angular.
+    * Invoke commands with `ng <command>`
+    * You need to install it globally (`-g`) so that you can use it without npm
 ```
 npm install -g @angular/cli
 ```
