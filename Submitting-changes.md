@@ -36,4 +36,4 @@ Now you're ready to commit your code!
 
 # Submitting your changes for review
 Before pushing your code up, make sure you've rebased your branch off master and ensured everything still works. If all goes well,
-push your code up, open a pull request and now your job is done (for now). Someone will review your code and either ask you to make changes or approve it. Once approved, if you're submitting your code to master, please **squash** your changes and give a well-written description to what your changes are. When the changes are squashed, your tiny commits will be lost and we'll have a clean, singular history on master.
+push your code up, open a pull request and now your job is done (for now). Someone will review your code and either ask you to make changes or approve it. Once approved, if you're submitting your code to master, please **squash** your changes and give a well-written description describing what your changes are. When the changes are squashed, your tiny commits will be lost and we'll have a clean, singular history on master.
