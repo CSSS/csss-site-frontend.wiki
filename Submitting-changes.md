@@ -13,7 +13,7 @@ Whether you've forked the repo or are working directly on here, it helps to keep
 
      e.g. `feat_22_class-dependency-builder`, similar to above, we know it's a project or feature, which issue it's linked to and what the project roughly is
 
-Please try and stick to these naming conventions. Also, try and base everything off of `master`.
+Please try and stick to these naming conventions. Also, try and base everything off of `master`. If you're working on stuff for the Angular rewrite, base your branch off `ng-rewrite`.
 
 # Before You Commit
 To ensure our code has consistent formatting and style, I've set up a few npm commands you should run before pushing up your changes.
