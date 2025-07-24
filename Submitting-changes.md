@@ -1,4 +1,4 @@
-# If you're new to development start here. 
+# If you're new to development start here
 ## Otherwise skip to [Starting Your Changes](#starting-your-changes)
 First off, welcome! This project was designed to help people learn about web development and working with a team. Please don't hesitate to contact me (the current maintainer of this repo) about this project. I'm here to help people learn and if I don't know the answer to your question then I'll help you find an answer.
 
