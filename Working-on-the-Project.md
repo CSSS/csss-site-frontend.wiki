@@ -26,6 +26,8 @@ This will generate the classic trio and a test file inside the folder `src/<path
 * `my-component.component.ts` Controller (TypeScript)
 * `my-component.component.spec.ts` Test file
 
+Now you can import this component into other components.
+
 # Static Sites
 Depending on what you're doing, you'll most likely be creating a trio of HTML/CSS/JavaScript files and placing them in `public/<feature>`. Read the feature specification/issue to figure out what needs to be done and if there is any confusion just ask!
 
