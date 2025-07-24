@@ -39,7 +39,8 @@ ng serve // only works after building
 
 # Optionals
 
-* You can serve the website over your local network, so you can test it on a different device. Run the following command after you have run the pre-build script
+* You can serve the website over your local network, so you can test it on a different device. Run the following command:
 ```
 ng serve --host=0.0.0.0
 ```
+and then you can access the site on a device on the same network at `http://<IP of hosting device>:8080`
