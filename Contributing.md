@@ -37,7 +37,7 @@ To ensure our code has consistent formatting and style, I've set up a few npm co
 These libraries are:
 [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/)
 
-Eventually there will be some checks that will block you from getting your changes reviewed until your code is properly formatted. I may add more checks in the future. You can see the ESLint rules I've set up in `eslint.config.mjs` and here.
+Eventually there will be some checks that will block you from getting your changes reviewed until your code is properly formatted. I may add more checks in the future. You can see the ESLint rules I've set up in `eslint.config.mjs`.
 You can find the npm commands in `package.json` under `scripts`. The commands are:
 ```shell
 npm run lint   # Runs ESLint to check for code that breaks certain rules
