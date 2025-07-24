@@ -15,7 +15,7 @@ Whether you've forked the repo or are working directly on here, it helps to keep
 
 Please try and stick to these naming conventions. Also, try and base everything off of `master`.
 
-# Before you commit
+# Before You Commit
 To ensure our code has consistent formatting and style, I've set up a few npm commands you should run before pushing up your changes.
 These libraries are:
 [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/)
@@ -34,6 +34,6 @@ npm run pre-commit // Runs ESLint and then Prettier
 
 Now you're ready to commit your code!
 
-# Submitting your changes for review
+# Submitting Your Changes
 Before pushing your code up, make sure you've rebased your branch off master and ensured everything still works. If all goes well,
 push your code up, open a pull request and now your job is done (for now). Someone will review your code and either ask you to make changes or approve it. Once approved, if you're submitting your code to master, please **squash** your changes and give a well-written description describing what your changes are. When the changes are squashed, your tiny commits will be lost and we'll have a clean, singular history on master.
