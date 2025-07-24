@@ -7,7 +7,7 @@ You will need:
     * To pull the repo
 * `node`: 22.X
     * To install the dependencies of the project
-    * You may want to use [Node Version Manager](https://github.com/nvm-sh/nvm) `nvm` to manage your Node version, in case you're working on other projects
+    * You may want to use [Node Version Manager](https://github.com/nvm-sh/nvm) `nvm` to manage your Node version, in case you're working on other Node projects
 * `npm`: 10.9.X
 * The Angular CLI: 20.X.X
     * This is used to generate all the components, services, directives, etc. in Angular.
@@ -16,3 +16,26 @@ You will need:
 ```
 npm install -g @angular/cli
 ```
+
+# Development
+1. Clone the repo (use SSH):
+```
+git clone git@github.com:CSSS/csss-site-frontend.git
+```
+
+2. Install the dependencies:
+```
+npm ci
+```
+
+3. Start the frontend server:
+```
+npm run start // will run some pre-build scripts
+or
+ng serve // only works after building
+```
+
+4. Access the site on your browser at `localhost:8080`. You're all done!
+
+
+ 
