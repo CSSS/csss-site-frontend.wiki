@@ -5,7 +5,7 @@ Use the links to jump to your appropriate skill level:
 
 Or to the area you'll be working on:
 * [Main Site](#main-site)
-* [Static Sites](
+* [Static Sites](#static-sites)
 
 # Starting out
 Welcome to this CSSS Project and thank you for showing interest! If you're here to learn about how web development works or just want to pad your resume with projects then this is a great place to start. The W3 Committee will do their best to help you start your journey. Before working on the Angular portion of the project, it might help to understand HTML/CSS/JavaScript. We recommend working on some static site projects before moving on to Angular. The point of this project is to help people understand web development at a more fundamental level; skipping the basics is not recommended.
