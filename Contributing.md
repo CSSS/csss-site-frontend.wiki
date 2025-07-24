@@ -73,7 +73,8 @@ git push origin <name-of-remote-branch>
 ```
 
 ### Opening a pull request
-Open a pull request (PR) on GitHub with the base as `main` and compare as your branch. Hit "Create a pull Request" and you're
+1. Go to the csss-site-frontend. If you've forked the repo you can do this a [number of ways](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
+2. Open a pull request (PR) on GitHub with the base as `main` and compare as your branch.
 <details>
     <summary>Open a PR on GitHub</summary>
 <img width="959" height="302" alt="image" src="https://github.com/user-attachments/assets/a8ba2ff0-f80b-4580-b379-b2c9cc59ba2c" />
