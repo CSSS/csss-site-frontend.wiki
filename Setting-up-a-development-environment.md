@@ -37,5 +37,9 @@ ng serve // only works after building
 
 4. Access the site on your browser at `localhost:8080`. You're all done!
 
+# Optionals
 
- 
+* You can serve the website over your local network, so you can test it on a different device. Run the following command after you have run the pre-build script
+```
+ng serve --host=0.0.0.0
+```
