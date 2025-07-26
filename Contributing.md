@@ -34,8 +34,7 @@ Whether you've forked the repo or are working directly on here, it helps to keep
 
      e.g. `rf_456_updated-theme`, similar to above, we know it's a refactor, which issue it's linked to and what area the refactor touched
 
-Please try and stick to these naming conventions.
-
+Commands to create a branch locally:
 ```shell
 # Update your local repository with the latest on remote
 git fetch
