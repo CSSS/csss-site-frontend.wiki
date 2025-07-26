@@ -1,5 +1,5 @@
 # What is this place?
-This page might seem a little strange, but I'm adding it in case people end up reading the wiki (lmao). This is where the current Webmaster can share their opinions and philosophies on this project and software development in general. This is not the place to present things related to your political, religious or non-development related beliefs. Future Webmasters, make sure to update this page and share your opinions.
+This page might seem a little strange, but I'm adding it in case people end up reading the wiki (lmao). This is where the current Webmaster can share their opinions and philosophies on this project and software development in general. This is not the place to present things related to your political, religious or non-development related beliefs. Future Webmasters, make sure to update this page and put a little thought into why you took the role.
 
 # Introduction
 If you've stumbled upon this, hello, my name is Jon and the best way to reach me is on Discord (disdasdefa or UID 186605452199591937). I started this page and have been the Webmaster since May 2025. I also started the current iteration of this repo, wrote most of the wiki and will probably be reviewing your code. I think it's a good idea to understand why I've made certain decisions, but if some things are unclear feel free to reach out to me.
