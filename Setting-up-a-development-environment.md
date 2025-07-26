@@ -17,6 +17,11 @@ You will need:
 npm install -g @angular/cli
 ```
 
+<details>
+     <summary>Angular CLI Analytics</summary>
+If you're prompted to install analytics, it's up to you if you want to say yes or not. You may work on other projects that want that. For this project we will not be using it, so just make sure you're not committing the analytics section in `angular.json`.
+</details>
+
 # Development
 0. If you're not on the W3 committee you won't be able to submit changes to the main repo. You will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it first.
 <img width="1234" height="48" alt="image" src="https://github.com/user-attachments/assets/2eda6d1e-4462-4d2c-89d4-77b8f08324ef" />
