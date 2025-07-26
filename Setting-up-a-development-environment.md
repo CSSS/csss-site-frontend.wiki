@@ -28,7 +28,7 @@ git clone git@github.com:CSSS/csss-site-frontend.git # if you forked the repo us
 
 2. Install the dependencies:
 ```shell
-npm ci
+npm install
 ```
 
 3. Start the frontend server:
