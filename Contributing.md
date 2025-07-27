@@ -89,6 +89,8 @@ git push origin <name-of-remote-branch>
 <img width="959" height="302" alt="image" src="https://github.com/user-attachments/assets/a8ba2ff0-f80b-4580-b379-b2c9cc59ba2c" />
 </details>
 
+When opening the PR, make sure request a review from someone in the W3 committee. If you don't know who to request, the person who maintains that feature is a good choice. If you don't know that then request a review from the Webmaster.
+
 Someone will review your code and either ask you to make changes or approve it. Once approved, your code will be **squashed**, so write a well-written description of your changes. When the changes are squashed, your smaller commits will be combined together into one big commit, so make sure to provide anything that could be important in the PR message, as that is what the log on git will show. If your code is tied to an issue, add a [closing keyword](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) to automatically close the issue once your PR is merged in. If your changes close multiple issues make sure to mention all of them.
 <details>
     <summary>Closing keywords</summary>
