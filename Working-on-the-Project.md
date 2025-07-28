@@ -26,7 +26,7 @@ Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/
 ## File naming conventions
 Files names should be kebab-case. Sass files should be prepended with an underscore (`_`).
 
-## Generating components
+## Generating Angular building blocks
 This mini-guide explains the workflow and commands you'll use to contribute to the main site. If you want to know more about what these commands do the [Angular docs](https://angular.dev/cli/generate) are a great reference for this section. The basic building blocks of Angular are components, services and directives. You can use the Angular CLI to generate these files in the current directory you're in.
 ```shell
 ng g[enerate] component/service/directive # the [enerate] part is optional, so `ng g component` generates a new component
