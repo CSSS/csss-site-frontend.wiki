@@ -57,16 +57,16 @@ I'm using this for icons. The Angular Material UI icon library is also available
 ### GSAP
 An animation library used for more complicated animations. So far it's been underutilized, but maybe in the future it'll be integral to the user experience of the site. I'm really bad at making things look nice and this made it easier to make certain animations. I'll usually default to CSS animations, anything that's too complicated will be made in GSAP.
 
+### TaigaUI
+Part of the role is to teach people how web development works. When you add a layer of abstraction things start becoming black boxes. If a bug pops up then you might not know where it came from. Even worse, you might just be putting a band-aid on something that needs surgery. I know I'm using a complicated framework like Angular, but the reason for that is because you're probably going to end up using a framework, so you might as well learn one. Your skills will sort of transfer. It's a balance I've needed to find and I think if we make our own components then we'll make ourselves more knowledgeable about how those libraries work.
+
+In the future, I'd like to see if we could make our own component library, something that could be shared across other CSSS projects. For now, I chose TaigaUI because it's less buggy than other options, doesn't use Tailwind, isn't Material and built for Angular.
+
 ## Libraries *NOT* used
 Web development is full of libraries that seem to do the same thing, just a little bit differently. Most just add an abstraction layer. These can be great if the goal is speed, but you run the risk of inserting bugs and not knowing how to fix them. Just because something is trendy that doesn't mean that it's good or will be maintained for a long time. I usually favour the future and learning fundamentals, so here's a few popular pieces of tech that didn't make the cut.
 
 ### Tailwind
 You're basically just writing CSS in HTML. This makes the HTML harder to read. I think it's best to know what's going on when you write CSS and if you don't get what every single Tailwind class is doing under the hood then that's a good way to make something sloppy or introduce bugs.
-
-### Material UI/DaisyUI/SpartanNG/ShadCDN/other component libraries
-Part of the role is to teach people how web development works. When you add a lair of abstraction, then things start becoming black boxes. If a bug pops up then you might not know where it came from. Even worse, you might just be putting a band-aid on something that needs surgery. I know I'm using a complicated framework like Angular, but the reason for that is because you're probably going to end up using a framework, so you might as well learn one. Your skills will sort of transfer. It's a balance I've needed to find and I think if we make our own components then we'll make ourselves more knowledgeable about how those libraries work.
-
-In the future, I'd like to see if we could make our own component library, something that could be shared across other CSSS projects.
 
 # AI and Coding
 This is weird topic to me. I've heard people complain about AI bringing doom and gloom... only for them to use it for their assignments. I'm not against LLM-generated code and will probably accept a bunch of it during my time in this role. If the code looks fine, integrates into the codebase fine and works fine then what's the issue? Now, if I notice something about your code that seems off then I will ask you about it. If you can't explain what's going on *without* using an LLM to tell you what to say then that's when I have a problem. I expect people to be able to justify why they did certain things and maintain things they submit.
