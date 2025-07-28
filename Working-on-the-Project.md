@@ -17,7 +17,7 @@ If you think you have a solid understanding, try making a [TODO app](https://fro
 
 If you're coming from a different framework and have a solid understanding of how they work, [this video is pretty good](https://www.youtube.com/watch?v=oUmVFHlwZsI). If you want just a basic understanding of components and services watch it starting from [here](https://youtu.be/oUmVFHlwZsI?si=tiHNH9RdL6dzC_zu&t=918) up to about **1:07:45**.
 
-Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/lets-build-a-pokedex-with-react-part-1-e1ba0b9387a7), but in Angular. Use the video as a guide or ask the W3 Committee.
+Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/lets-build-a-pokedex-with-react-part-1-e1ba0b9387a7), but in Angular. Use the video as a guide or ask the W3 Committee if you get stuck.
 
 # Main Site
 When working on the main site, utilize the Angular CLI as much as possible. This is to ensure your code is scaffolded properly.
