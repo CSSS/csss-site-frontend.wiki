@@ -137,7 +137,8 @@ git push origin <name-of-remote-branch>
 > 1. Branch B (our branch) is reset to the last common ancestor, so that the branches become identical at *that* point in time
 > 2. We "replay" all of the commits branch A has had since this last common ancestor
 > 3. Then we "replay" all of branch B's commits on top
-> The end result is a branch that looks like: <same-history> - <branch A's different commits> - <branch B's different commits>
+> 
+> The end result is a branch that looks like: [common history] - [branch A's different commits] - [branch B's different commits]
 >
 > So then why do we rebase when testing our changes on `main`? By rebasing your changes onto main you find out two things: are your changes compatible with `main` right *now*, and did someone else change something that is incompatible with your code? This is why you should test afterwards, you might use a function that was changed and now your whole feature doesn't work.
 
