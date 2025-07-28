@@ -39,8 +39,8 @@ ng generate component <name> --dry-run
 
 For example, if you're working on a new component, you would do:
 ```shell
-cd src/<path/to/parent/folder> my-component # Make sure you're in the parent folder that you want to generate the component in
-ng g[enerate] c[omponent] my # The `ng g c` is equivalent to `ng generate component`
+cd src/<path/to/parent/folder> # Make sure you're in the parent folder that you want to generate the component in
+ng g[enerate] c[omponent] my-component # The `ng g c` is equivalent to `ng generate component`
 ```
 This will generate the classic trio and a test file inside the folder `src/<path/to/parent/folder>/my-component/`
 * `my-component.component.html` Template (HTML)
