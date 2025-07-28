@@ -20,7 +20,8 @@ If you're coming from a different framework and have a solid understanding of ho
 Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/lets-build-a-pokedex-with-react-part-1-e1ba0b9387a7), but in Angular. Use the video as a guide or ask the W3 Committee if you get stuck.
 
 # Main Site
-When working on the main site, utilize the Angular CLI as much as possible. This is to ensure your code is scaffolded properly.
+* Number 1 rule is to ask questions if you're not sure about something. Angular is highly-opinionated, meaning there's usually a "correct" way to do something
+* When working on the main site, utilize the Angular CLI when any Angular building block (components, services, directives, etc.). This is to ensure your code is scaffolded properly.
 
 ## File naming conventions
 Files names should be kebab-case. Sass files should be prepended with an underscore (`_`).
