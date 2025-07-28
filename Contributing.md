@@ -105,7 +105,7 @@ Before pushing your code up, make sure you've [rebased](https://git-scm.com/book
 
 ```shell
 git fetch # Update your local repository with any changes on remote
-git rebase origin main # Update your local
+git rebase origin main # Rebase your changes onto the latest main changes
 ```
 You can push your code up at this point.
 
@@ -118,11 +118,28 @@ git push origin <name-of-remote-branch>
 
 > A merge conflict happens when the incoming branch can't apply its changes to the target branch. This happens when a commit on one branch makes changes to a line in a file and a commit on the other branch also makes a change at the exact same place. Git doesn't know which change should go here so it stops and asks you what to do. This video explains it pretty well https://www.youtube.com/watch?v=HosPml1qkrg.
 > 
-> Remember, when you created your branch, it was a snapshot of whatever branch you made it from. That means if the original branch gets updated your branch will be unaware of these changes. Rebasing your branch onto `main` means you apply all of the commits that are on your branch, but not on `main`, one-by-one until it either fails (meaning there's a conflict) or it succeeds (meaning you changes were applied cleanly). Just because it applied cleanly, that doesn't mean your feature works still works! That's why you need to test it you rebase.
+> Remember, when you created your branch, it was a snapshot of whatever branch you made it from. That means if the original branch gets updated your branch will be unaware of these changes. Rebasing your branch onto `main` means you apply all of the commits that are on your branch--but not on `main`--one-by-one onto `main` until it either fails (meaning there's a conflict) or it succeeds (meaning your changes were applied cleanly). Just because your changes applied cleanly that doesn't mean your feature works still works! That's why you need to test it you rebase.
 > 
 > If you receive a merge conflict when you open a pull request it's not the end of the world! Merge conflicts are inevitable and sometimes resolving them is super easy! The video explains how to resolve merge conflicts in VSCode, but the principle is the same everywhere: tell git what the code should look like.
 > 
 > A good trick to avoid conflicts is by regularly syncing your branch with whatever it was based off of. This is either done by regularly rebasing your branch off its original branch(do this if you branch has not been pushed to remote) or by merging your branch with the original branch (do this if you have pushed your branch to GitHub already).
+
+</details>
+
+<details>
+<summary>Rebasing vs merging</summary>
+
+> Another way of thinking about your branch is it's a timeline of events, the events being your commits. Merging, at a high level, is simple, git takes a target branch (the branch you're on) and a source branch (the branch you declare in the command) and it attempts to bring all their changes together. How does git know the order of events the timeline should follow? Git has a few strategies, but it can get complicated very quickly, so I'll defer you to this [article](https://www.atlassian.com/git/tutorials/using-branches/merge-strategy) if you want to know more. The end product of a merge looks different based on the strategy, but in the end you'll have a branch that contains all the changes both branches had.
+> 
+> Rebasing is a different concept and it doesn't necessarily require you to work with multiple branches. Rebasing let's you rewrite "history". Using the timeline analogy, this means you can change the order events happened in. You can change commit messages. You can add changes to an existing commit or combine two commits together. Rebasing is very powerful, but it can also cause issues with between your local and remote branches. This is why I suggest not rebasing if your branch has already been uploaded; if the two branches (local and remote) have conflicting histories then pushing will fail.
+> 
+> When we rebase our changes (branch B) onto the original (branch A), here is what (roughly) happens:
+> 1. Branch B (our branch) is reset to the last common ancestor, so that the branches become identical at *that* point in time
+> 2. We "replay" all of the commits branch A has had since this last common ancestor
+> 3. Then we "replay" all of branch B's commits on top
+> The end result is a branch that looks like: <same-history> - <branch A's different commits> - <branch B's different commits>
+>
+> So then why do we rebase when testing our changes on `main`? By rebasing your changes onto main you find out two things: are your changes compatible with `main` right *now*, and did someone else change something that is incompatible with your code? This is why you should test afterwards, you might use a function that was changed and now your whole feature doesn't work.
 
 </details>
 
