@@ -22,11 +22,11 @@ If you're coming from a different framework and have a solid understanding of ho
 Then, I recommend doing this [Pokedex React project](https://blog.cloudboost.io/lets-build-a-pokedex-with-react-part-1-e1ba0b9387a7), but in Angular. Use the video as a guide or ask the W3 Committee if you get stuck.
 
 # Main Site
-* Number 1 rule is to ask questions if you're not sure about something. Angular is highly-opinionated, meaning there's usually a "correct" way to do something
-* When working on the main site, utilize the Angular CLI when any Angular building block (components, services, directives, etc.). This is to ensure your code is scaffolded properly.
+* Number 1 rule is to ask questions if you're not sure about something. Angular is highly-opinionated, meaning there's usually a "correct" way to do something, so sometimes it's better if we just tell you why some things are done a certain way
+* Utilize the Angular CLI when any Angular building block (components, services, directives, etc.), so that all of your code is properly set up
 
 ## File naming conventions
-Files names should be kebab-case. Sass files should be prepended with an underscore (`_`).
+Files names should be kebab-case. Sass files should be prepended with an underscore (`_`) to indicate they're a partial. This ensures the Sass compiler doesn't create redundant values.
 
 ## Generating Angular building blocks
 This mini-guide explains the workflow and commands you'll use to contribute to the main site. If you want to know more about what these commands do the [Angular docs](https://angular.dev/cli/generate) are a great reference for this section. The basic building blocks of Angular are components, services and directives. You can use the Angular CLI to generate these files in the current directory you're in.
