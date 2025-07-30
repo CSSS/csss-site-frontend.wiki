@@ -10,6 +10,8 @@ Or to the area you'll be working on:
 # Starting out
 Welcome to this CSSS Project and thank you for showing interest! If you're here to learn about web development or just want to pad your resume with projects then this is a great place to start. The W3 Committee will do their best to help you start your journey. Before working on the Angular portion of the project, it might help to understand HTML/CSS/JavaScript. We recommend working on some static site projects before moving on to Angular. The point of this project is to help people understand web development at a more fundamental level; skipping the basics is not recommended.
 
+It's a little bit overused, but try making a [TODO app](https://frontendmasters.com/blog/building-a-todo-app-from-scratch-step-1-planning-design/) using HTML/CSS/JavaScript only.
+
 ## New to Angular
 I recommend doing the [Angular tutorial](https://angular.dev/tutorials) if you're completely new to Angular.
 
