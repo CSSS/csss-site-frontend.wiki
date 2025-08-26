@@ -54,8 +54,8 @@ I just spent a bunch of time talking about the type of developer I am, so let me
 ### FontAwesome
 I'm using this for icons. The Angular Material UI icon library is also available, but Angular Material is a bit too... bland for me. Makes me feel like I'm making a Google application.
 
-### GSAP
-An animation library used for more complicated animations. So far it's been underutilized, but maybe in the future it'll be integral to the user experience of the site. I'm really bad at making things look nice and this made it easier to make certain animations. I'll usually default to CSS animations, anything that's too complicated will be made in GSAP.
+### NGXUI
+No tailwind necessary, native to Angular and fully customizable. Easier to drop in than a full component library.
 
 ## Libraries *NOT* used
 Web development is full of libraries that seem to do the same thing, just a little bit differently. Most just add an abstraction layer. These can be great if the goal is speed, but you run the risk of inserting bugs and not knowing how to fix them. Just because something is trendy that doesn't mean that it's good or will be maintained for a long time. I usually favour the future and learning fundamentals, so here's a few popular pieces of tech that didn't make the cut.
