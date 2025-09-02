@@ -46,9 +46,15 @@ ng serve # only works after building
 4. Access the site on your browser at `localhost:8080`. You're all done!
 
 # Optionals
+The following sections describe options that can help you develop you features.
 
-* You can serve the website over your local network, so you can test it on a different device. Run the following command:
+## Serve the site locally
+You can serve the website over your local network, so you can test it on a different device in the same network.
+
+**DO NOT DO THIS ON A PUBLIC NETWORK. This will not work over data as well**
+
+Run the following command:
 ```shell
 ng serve --host=0.0.0.0
 ```
-and then you can access the site on a device on the same network at `http://<IP of hosting device>:8080`
+You can then access the site on the other device at `http://<IP of hosting device>:8080`.
