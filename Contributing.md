@@ -1,4 +1,3 @@
-**Treat `ng-rewrite` as `main` for now**
 #  TL;DR
 1. Name your branch appropriately
     1.  `fix_issue-number_short-description-of-issue` for bug fixes. Omit `issue-number` if there is no issue/ticket on GitHub for the bug
