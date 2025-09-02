@@ -38,9 +38,9 @@ npm install
 
 3. Start the frontend server:
 ```shell
-npm run start // will run some pre-build scripts
+npm run start # will run some pre-build scripts
 or
-ng serve // only works after building
+ng serve # only works after building
 ```
 
 4. Access the site on your browser at `localhost:8080`. You're all done!
