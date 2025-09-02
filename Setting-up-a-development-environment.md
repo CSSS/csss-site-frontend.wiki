@@ -49,9 +49,9 @@ ng serve # only works after building
 The following sections describe options that can help you develop you features.
 
 ## Serve the site locally
-You can serve the website over your local network, so you can test it on a different device in the same network.
+You can serve the website over your local network, so you can test it on a different device in the same network. You might need to open ports depending on your host device.
 
-**DO NOT DO THIS ON A PUBLIC NETWORK. This will not work over data as well**
+**DO NOT DO THIS ON A PUBLIC NETWORK**
 
 Run the following command:
 ```shell
