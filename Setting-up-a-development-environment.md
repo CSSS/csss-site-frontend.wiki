@@ -5,10 +5,10 @@ You will need:
     * Follow [this](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) on how to do it
 * `git`: latest versions work fine, I have never encountered issues with versions of git before
     * To interact with the repo
-* `node`: 22.X
+* `node`:
     * To install the dependencies of the project
     * You may want to use [Node Version Manager](https://github.com/nvm-sh/nvm) `nvm` to manage your Node version, in case you're working on other Node projects
-* `npm`: 10.9.X
+* `npm`:
 * The Angular CLI: 20.X.X
     * This is used to generate all the components, services, directives, etc. in Angular.
     * Invoke commands with `ng <command>`
