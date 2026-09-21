@@ -8,18 +8,6 @@ You will need:
 * `node` and `npm`:
     * To install the dependencies of the project
     * You may want to use [Node Version Manager](https://github.com/nvm-sh/nvm) `nvm` to manage your Node version, in case you're working on other Node projects
-* The Angular CLI: 20.X.X
-    * This is used to generate all the components, services, directives, etc. in Angular.
-    * Invoke commands with `ng <command>`
-    * You need to install it globally (`-g`) so that you can use it without npm
-```
-npm install -g @angular/cli
-```
-
-<details>
-     <summary>Angular CLI Analytics</summary>
-If you're prompted to install analytics, it's up to you if you want to say yes or not. You may work on other projects that want that. For this project we will not be using it, so just make sure you're not committing the analytics section in `angular.json`.
-</details>
 
 # Development
 0. If you're not on the W3 committee you won't be able to submit changes to the main repo. You will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it first.
